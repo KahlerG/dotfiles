@@ -1,0 +1,19 @@
+/* ~/.config/matugen/templates/waybar-colors.css */
+
+@define-color background           {{colors.background.dark.rgba}};
+@define-color surface              {{colors.surface.dark.rgba}};
+@define-color surface-container    {{colors.surface_container.dark.rgba}};
+@define-color surface-variant      {{colors.surface_variant.dark.rgba}};
+
+@define-color foreground           {{colors.on_background.dark.rgba}};
+@define-color foreground-variant   {{colors.on_surface_variant.dark.rgba}};
+
+@define-color primary              {{colors.primary.dark.rgba}};
+@define-color primary-container    {{colors.primary_container.dark.rgba}};
+@define-color on-primary           {{colors.on_primary.dark.rgba}};
+@define-color on-primary-container {{colors.on_primary_container.dark.rgba}};
+
+@define-color secondary            {{colors.secondary.dark.rgba}};
+@define-color tertiary             {{colors.tertiary.dark.rgba}};
+@define-color error                {{colors.error.dark.rgba}};
+

@@ -1,0 +1,199 @@
+@import "colors.css";
+
+* {
+  border: none;
+  border-radius: 0;
+  font-family: "Iosevka Nerd Font";
+  font-size: 15px;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+#custom-openbracket,
+#custom-closebracket {
+  margin: 0 5px;
+}
+
+/* Base Bar Settings */
+window#waybar {
+  background: @transparent;
+  border-bottom: 0px solid transparent;
+  color: @foreground;
+  transition: background-color 0.5s;
+}
+
+window#waybar.hidden {
+  opacity: 0.2;
+}
+
+window#waybar.empty {
+  background: transparent;
+}
+
+window#waybar.empty #window {
+  background: transparent;
+}
+
+/* Configuring the island layouts */
+.modules-left {
+  margin: 10px 0 0 10px;
+  padding: 0 0 0 7px;
+  background-color: @background;
+  border: 2px solid @primary; /* Fixed from @focused */
+}
+
+.modules-center {
+  margin: 10px 0 0 0;
+  padding: 0 10px 0 10px;
+  background-color: @background;
+  border: 2px solid @primary; /* Fixed from @focused */
+}
+
+.modules-right {
+  margin: 10px 10px 0 0;
+  padding: 0 10px 0 10px;
+  background-color: @background;
+  border: 2px solid @primary; /* Fixed from @focused */
+}
+
+button {
+  border: none;
+}
+
+/* Left Island Menu Panels */
+#custom-arch,
+#custom-powerprofile,
+#custom-themeswitcher {
+  padding-right: 10px;
+  padding-left: 5px;
+  font-size: 15px;
+  border-radius: 8px;
+}
+
+#custom-arch:hover {
+  color: @secondary; /* Fixed from @color1 */
+}
+
+#custom-powerprofile:hover {
+  color: @secondary; /* Fixed from @color1 */
+}
+
+#custom-themeswitcher:hover {
+  color: @secondary; /* Fixed from @color1 */
+}
+
+/* Workspace Panels */
+#workspaces button {
+  min-width: 0;
+  padding: 0 8px 0 8px;
+  background-color: transparent;
+  color: @foreground; /* Fixed from @text */
+  border-radius: 0;
+}
+
+#workspaces button:hover {
+  background-color: @surface-variant; /* Fixed from @second-background */
+}
+
+#workspaces button.active {
+  color: @primary; /* Fixed from @focused2 */
+  background-color: @surface-variant; /* Fixed from @second-background */
+}
+
+#workspaces button.urgent {
+  background-color: @error; /* Fixed from @urgent */
+}
+
+.modules-left>widget:first-child>#workspaces {
+  margin-left: 0;
+}
+
+.modules-right>widget:last-child>#workspaces {
+  margin-right: 0;
+}
+
+/* Media Player */
+#mpris {
+  margin: 0 0 0 5px;
+  padding: 0 9px;
+  background-color: @background;
+  color: @foreground; /* Fixed from @text */
+}
+
+#mpris.playing {
+  background-color: @tertiary; /* Fixed from @color3 */
+  border-radius: 2px;
+  color: @background;
+}
+
+/* Center Module Window Title */
+#window {
+  padding: 0 5px;
+}
+
+/* Right Island Modules */
+#clock,
+#battery,
+#cpu,
+#memory,
+#custom-clipboard,
+#custom-bluetooth,
+#network {
+  padding: 0 10px;
+}
+
+#clock:hover,
+#battery:hover,
+#custom-cpu:hover,
+#custom-clipboard:hover,
+#custom-bluetooth:hover,
+#network:hover,
+#idle_inhibitor:hover,
+#custom-swaync:hover,
+#backlight:hover,
+#wireplumber:hover {
+  color: @secondary; /* Fixed from @color1 */
+}
+
+#idle_inhibitor {
+  padding: 0 10px 0 0;
+}
+
+#custom-powerprofile {
+  padding: 0 8px 0 4px;
+}
+
+#backlight,
+#wireplumber {
+  padding: 0 5px;
+}
+
+#wireplumber.muted {
+  background-color: @surface-variant; /* Fixed from @color2 */
+}
+
+#custom-swaync {
+  padding: 0 10px 0 5px;
+  font-size: 16px;
+  color: @foreground; /* Fixed from @text */
+}
+
+#battery.charging,
+#battery.plugged {
+  background-color: @primary ; /* Fixed from @focused2 */
+  color: @background;
+}
+
+#battery.critical:not(.charging) {
+  background-color: @error; /* Fixed from @urgent */
+  color: @foreground; /* Fixed from @text */
+  animation: blink 0.5s steps(12) infinite alternate;
+}
+
+@keyframes blink {
+  to {
+    background-color: @surface-variant; /* Fixed from @second-background */
+    color: @foreground; /* Fixed from @text */
+  }
+}
+

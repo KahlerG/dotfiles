@@ -1,0 +1,19 @@
+/* ~/.config/matugen/templates/waybar-colors.css */
+
+@define-color background           rgba(18, 19, 24, 1);
+@define-color surface              rgba(18, 19, 24, 1);
+@define-color surface-container    rgba(30, 31, 37, 1);
+@define-color surface-variant      rgba(69, 70, 79, 1);
+
+@define-color foreground           rgba(227, 225, 233, 1);
+@define-color foreground-variant   rgba(198, 198, 208, 1);
+
+@define-color primary              rgba(182, 196, 255, 1);
+@define-color primary-container    rgba(53, 68, 121, 1);
+@define-color on-primary           rgba(29, 45, 97, 1);
+@define-color on-primary-container rgba(220, 225, 255, 1);
+
+@define-color secondary            rgba(194, 197, 221, 1);
+@define-color tertiary             rgba(227, 186, 218, 1);
+@define-color error                rgba(255, 180, 171, 1);
+

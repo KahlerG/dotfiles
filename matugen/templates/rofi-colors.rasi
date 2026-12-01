@@ -1,0 +1,43 @@
+* {
+    background: {{colors.background.dark.hex}};
+    background-alt: {{colors.surface_container.dark.hex}};
+    surface: {{colors.surface.dark.hex}};
+    surface-variant: {{colors.surface_variant.dark.hex}};
+    
+/* Text */
+
+    foreground: {{colors.on_background.dark.hex}};
+    foreground-alt: {{colors.on_surface_variant.dark.hex}};
+    text-primary: {{colors.on_surface.dark.hex}};
+
+/* Accents */
+    
+    selected-background: {{colors.primary_container.dark.hex}};
+    selected-foreground: {{colors.on_primary_container.dark.hex}};
+    accent: {{colors.primary.dark.hex}};
+    accent-active: {{colors.tertiary.dark.hex}};
+
+    urgent: {{colors.error.dark.hex}};
+    on-urgent: {{colors.on_error.dark.hex}};
+
+/* Extra Surface Containers */
+
+    surface-container-lowest: {{colors.surface_container_lowest.dark.hex}};
+    surface-container-low: {{colors.surface_container_low.dark.hex}};
+    surface-container-high: {{colors.surface_container_high.dark.hex}};
+    surface-container-highest: {{colors.surface_container_highest.dark.hex}};
+    surface-tint: {{colors.surface_tint.dark.hex}};
+
+/* Inverses */
+
+    inverse-surface: {{colors.inverse_surface.dark.hex}};
+    inverse-on-surface: {{colors.inverse_on_surface.dark.hex}};
+    inverse-primary: {{colors.inverse_primary.dark.hex}};
+
+/* Borders and Extra Alerts */
+
+    outline: {{colors.outline.dark.hex}};
+    outline-variant: {{colors.outline_variant.dark.hex}};
+    urgent-container: {{colors.error_container.dark.hex}};
+}
+
